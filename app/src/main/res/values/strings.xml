@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">Traducao_Dio</string>
+    <string name="saudacao" translatable="false">"Ola mundo!!!"</string>
+</resources>
